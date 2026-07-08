@@ -1,0 +1,19 @@
+# Node
+authapp-backend/node_modules/
+authapp-backend/.env
+
+# Flutter
+authapp_flutter/build/
+authapp_flutter/.dart_tool/
+authapp_flutter/.packages
+authapp_flutter/.flutter-plugins
+authapp_flutter/.flutter-plugins-dependencies
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
